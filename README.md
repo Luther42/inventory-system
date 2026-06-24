@@ -6,8 +6,8 @@ A full-stack inventory management system built with **Laravel 13** and **MySQL**
 
 ## Developers
 
-Nale, Luther Ian S.
-Dulaca, Amando III R.
+- Nale, Luther Ian S.
+- Dulaca, Amando III R.
 
 Built as part of a full-stack Web Development project.
 
